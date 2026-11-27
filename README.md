@@ -96,4 +96,4 @@ Working on AegisNet taught me how network traffic actually behaves at packet lev
 
 ---
 
-**Mubiru Hamza Ryan** · Kampala, Uganda · hamzaryan85@gmail.com
+**Mubiru Hamza Ryan** · Kampala, Uganda
